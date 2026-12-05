@@ -1,13 +1,17 @@
-# Oi, sou Yuri Peixinho!
 
-Engenheiro de Software com +5 anos de experiência em SaaS, ERPs e fábrica de software. Especializado em automação de processos bancários (cobranças, pagamentos, débito automático) e obrigações fiscais governamentais (SPED). Atualmente atuo como Tech Lead de time financeiro, que envolve Investimentos, Fiscal, Contabilidade e Empréstimo com foco em modernização de sistemas legados e arquitetura de sistemas em .NET, React e TypeScript.
+
+
+# Oi, sou o Yuri Peixinho 👋
+
+Engenheiro de Software (.NET, React, TypeScript) especializado em modernizar sistemas financeiros regulados sem parar a operação. Hoje sou Tech Lead do time financeiro (fiscal, investimentos, contábil e empréstimo) de um ERP multi-tenant para entidades de previdência complementar, na JCM Consultores, liderando 3 engenheiros.
+
+No dia a dia, lido com sistemas em que atraso ou erro vira multa ou passivo contábil: obrigações fiscais governamentais (SPED — e-Financeira, EFD-Reinf, DCTFWeb) e integrações bancárias diretas (CNAB 240/400, com Itaú, Bradesco, Santander, Banco do Brasil e Citi).
 
 ## Sobre mim
 
-- 🎓 Graduado em Análise e Desenvolvimento de Sistemas, UNINASSAU
-- 🎓 Pós-graduando em Engenharia de Software, PUC Minas
-- 🖥️ No tempo livre eu construo soluções na [Ridae](https://github.com/ridae-org) :)
-- 📚 Compartilho aprendizados resultantes dos estudos diários no [Dev.To](https://dev.to/yuripeixinho) e [Notion](https://yuripeixinho.notion.site/caderno-1b2671b57a3e80a49c8bcd4056c5d07f), com conteúdos baseados em experiências reais de desenvolvimento
+- Escrevo sobre o que aprendo no dia a dia no [Dev.to](https://dev.to/yuripeixinho) e guardo notas mais soltas no [Notion](https://yuripeixinho.notion.site/caderno-1b2671b57a3e80a49c8bcd4056c5d07f)
+- Contribuo com projetos pessoais na [Ridae](https://github.com/ridae-org)
+- Pós-graduando em Engenharia de Software (PUC Minas) · Tecnólogo em Análise e Desenvolvimento de Sistemas (UNINASSAU)
 
 ## 📫 Conecte-se comigo
 
